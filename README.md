@@ -29,11 +29,11 @@ Report Generation Agent creates final assessment.
 Recruiter reviews recommendation.
 
 ## Key Benefits
-80% reduction in L1 screening effort
-Consistent interview process
-Faster candidate evaluation
-Objective scoring methodology
-Improved hiring quality
-Better interviewer productivity
+- 80% reduction in L1 screening effort
+- Consistent interview process
+- Faster candidate evaluation
+- Objective scoring methodology
+- Improved hiring quality
+- Better interviewer productivity
   
   

@@ -12,8 +12,38 @@ The solution leverages Large Language Models (LLMs), Retrieval-Augmented Generat
 - Produce standardized interview reports
 - Improve hiring decisions through AI-assisted assessments
 
-- ## System Architecture
+## System Architecture
   ┌─────────────────────┐
   │ Candidate Resume    │
   └──────────┬──────────┘
-             │           ▼29┌─────────────────────┐30│ Resume Screening    │31│ Agent               │32└──────────┬──────────┘33           │34           ▼35┌─────────────────────┐36│ Question Generation │37│ Agent               │38└──────────┬──────────┘39           │40           ▼41┌─────────────────────┐42│ Interview           │43│ Conversation Agent  │44└──────────┬──────────┘45           │46           ▼47┌─────────────────────┐48│ Evaluation Agent    │49└──────────┬──────────┘50           │51           ▼52┌─────────────────────┐53│ Report Generation   │54│ Agent               │55└─────────────────────┘
+             │
+             ▼
+  ┌─────────────────────┐
+  │ Resume Screening    │
+  │ Agent               │
+  └──────────┬──────────┘
+             │
+             ▼
+  ┌─────────────────────┐
+  │ Question Generation │
+  │ Agent               │
+  └──────────┬──────────┘
+             │
+             ▼
+  ┌─────────────────────┐
+  │ Interview           │
+  │ Conversation Agent  │
+  └──────────┬──────────┘
+             │
+             ▼
+  ┌─────────────────────┐
+  │ Evaluation Agent    │
+  └──────────┬──────────┘
+             │
+             ▼
+  ┌─────────────────────┐
+  │ Report Generation   │
+  │ Agent               │
+  └─────────────────────┘
+  
+  
